@@ -8,6 +8,12 @@
 
 المتوسط والوسيط والمنوال، المدى والتباين والانحراف المعياري، المئينات والمدى الربيعي (IQR)، الشواذ والالتواء — من الصفر وبالكود.
 
+## الملزمة 2 — الاحتمال والتوزيع الطبيعي
+
+[booklets/statistics-before-ml-02-probability-and-normal-distribution.pdf](booklets/statistics-before-ml-02-probability-and-normal-distribution.pdf) — 22 صفحة
+
+الاحتمال من الصفر، المتممة وقاعدة الجمع، ذو الحدين، بواسون، التوزيع الأسي، التوزيع الطبيعي وقاعدة 68 · 95 · 99.7، الدرجة المعيارية z والجدول، والسؤال العكسي من نسبة مئوية لحد فعلي — بأرقام من نفس ملف البيانات وبالكود.
+
 ## البيانات
 
 `data/branch_sales_simulated.csv` — 540 صف: 6 فروع × 90 يوم، من 2026-10-01 لـ 2026-12-29. الأعمدة: التاريخ، الفرع (عربي وإنجليزي)، عدد الفواتير، المبيعات، المرتجعات، مصروف الإعلانات، عرض ترويجي.
@@ -21,6 +27,6 @@
 
 ## English
 
-A 7-part statistics series that builds up to machine learning. Booklet 1 covers describing data and distributions — mean, median, mode, spread, percentiles, outliers and skew — from scratch and with code.
+A 7-part statistics series that builds up to machine learning. Booklet 1 covers describing data and distributions — mean, median, mode, spread, percentiles, outliers and skew — from scratch and with code. Booklet 2 covers probability and the normal distribution — complements, binomial, Poisson, exponential, the normal curve, z-scores and the inverse percentile question.
 
 All data here and in the booklet is simulated, generated for practice, not from any real company. The booklets are study material.
